@@ -1,0 +1,30 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "python-string-similarity",
+    "identifier": "https://luozhouyang.github.io/python-string-similarity/",
+    "documentationUrl": "https://luozhouyang.github.io/python-string-similarity/"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:luozhouyang.github.io:docs-python_2Dstring_2Dsimilarity:index",
+      "displayName": "python-string-similarity documentation index",
+      "type": "text/plain",
+      "url": "https://luozhouyang.github.io/python-string-similarity/llms.txt",
+      "representativeQueries": [
+        "Find the python-string-similarity documentation",
+        "List topics covered by python-string-similarity"
+      ]
+    },
+    {
+      "identifier": "urn:air:luozhouyang.github.io:docs-python_2Dstring_2Dsimilarity:home",
+      "displayName": "python-string-similarity overview",
+      "type": "text/markdown",
+      "url": "https://luozhouyang.github.io/python-string-similarity/index.md",
+      "representativeQueries": [
+        "Get started with python-string-similarity",
+        "Read an overview of python-string-similarity"
+      ]
+    }
+  ]
+}
