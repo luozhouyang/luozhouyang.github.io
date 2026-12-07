@@ -8,9 +8,10 @@ export const site = {
   github: 'https://github.com/luozhouyang',
   repo: 'https://github.com/luozhouyang/luozhouyang.github.io',
   url: 'https://luozhouyang.github.io',
+  logs: '/logs/',
   nav: [
     { label: '任务档案', href: '/#work' },
-    { label: '日志', href: '/blog/' },
+    { label: '日志', href: '/logs/' },
     { label: '关于', href: '/#about' },
   ],
   stats: [
